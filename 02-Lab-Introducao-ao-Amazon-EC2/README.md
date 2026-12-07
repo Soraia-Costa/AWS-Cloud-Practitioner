@@ -1,4 +1,4 @@
-# 11 – Lab: Introdução ao Amazon EC2
+# 02 – Lab: Introdução ao Amazon EC2
 
 ## Sobre o laboratório
 
