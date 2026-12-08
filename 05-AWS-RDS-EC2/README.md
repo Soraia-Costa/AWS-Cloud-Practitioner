@@ -1,4 +1,4 @@
-# Laboratório 04 – Criação e conexão de banco de dados Amazon RDS com EC2
+# Laboratório 05 – Criação e conexão de banco de dados Amazon RDS com EC2
 
 ## 1. Objetivo
 
