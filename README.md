@@ -36,20 +36,30 @@ Realização de testes de conexão por meio de uma aplicação web hospedada na 
 
 A atividade permitiu praticar a integração entre serviços AWS, o gerenciamento de banco de dados relacional e os conceitos de segurança na comunicação entre recursos.
 
+### 🔹 06 – AWS Command Line Interface (CLI)
+
+Introdução à AWS Command Line Interface (AWS CLI), ferramenta que permite interagir com os serviços da Amazon Web Services por meio de comandos executados no terminal Linux.
+
+Instalação e verificação da versão da AWS CLI, explorando a utilização da linha de comando como alternativa ao Console de Gerenciamento da AWS.
+
+A atividade contribuiu para o conhecimento de ferramentas de administração de ambientes em nuvem.
+
 ## 🛠️ Tecnologias e serviços
 
 - Amazon Web Services (AWS)
 - AWS Management Console
-- AWS IAM (Identity and Access Management)
+- AWS Command Line Interface (CLI)
 - Amazon EC2
 - Amazon VPC
 - Amazon S3
 - Amazon RDS
+- AWS IAM (Identity and Access Management)
 - MySQL
 - Security Groups
 - IAM Users, Groups e Policies
 - Amazon Linux 2023
 - Apache HTTP Server
+- Linux Terminal
 - Cloud Computing
 
 ## 📚 Conhecimentos praticados
@@ -66,6 +76,8 @@ A atividade permitiu praticar a integração entre serviços AWS, o gerenciament
 - Integração entre EC2 e RDS.
 - Configuração de regras de acesso ao banco de dados.
 - Testes de conectividade entre aplicação web e banco de dados.
+- Introdução à AWS CLI e utilização do terminal Linux.
+- Verificação da versão da AWS CLI.
 - Monitoramento e validação de recursos em ambiente AWS.
 
 ## 📂 Organização do repositório
