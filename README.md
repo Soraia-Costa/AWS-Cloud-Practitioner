@@ -26,6 +26,16 @@ Criação e gerenciamento de usuários e grupos no AWS Identity and Access Manag
 
 Realização de testes para validar acessos permitidos e negados, aplicando na prática o princípio do menor privilégio e a importância do controle de acesso aos recursos da nuvem.
 
+### 🔹 05 – Amazon RDS e integração com Amazon EC2
+
+Criação e configuração de uma instância de banco de dados relacional utilizando o Amazon Relational Database Service (RDS) com mecanismo MySQL.
+
+Configuração de Security Group para permitir a comunicação entre a instância EC2 e o banco de dados RDS, utilizando a porta TCP 3306 e restringindo o acesso à origem autorizada.
+
+Realização de testes de conexão por meio de uma aplicação web hospedada na EC2, verificando a comunicação com o banco de dados e a exibição dos registros na aplicação Address Book.
+
+A atividade permitiu praticar a integração entre serviços AWS, o gerenciamento de banco de dados relacional e os conceitos de segurança na comunicação entre recursos.
+
 ## 🛠️ Tecnologias e serviços
 
 - Amazon Web Services (AWS)
@@ -34,9 +44,11 @@ Realização de testes para validar acessos permitidos e negados, aplicando na p
 - Amazon EC2
 - Amazon VPC
 - Amazon S3
+- Amazon RDS
+- MySQL
 - Security Groups
 - IAM Users, Groups e Policies
-- Amazon Linux
+- Amazon Linux 2023
 - Apache HTTP Server
 - Cloud Computing
 
@@ -50,6 +62,10 @@ Realização de testes para validar acessos permitidos e negados, aplicando na p
 - Gerenciamento de usuários, grupos e permissões com IAM.
 - Aplicação de políticas de acesso.
 - Princípio do menor privilégio.
+- Criação e configuração de banco de dados relacional com Amazon RDS.
+- Integração entre EC2 e RDS.
+- Configuração de regras de acesso ao banco de dados.
+- Testes de conectividade entre aplicação web e banco de dados.
 - Monitoramento e validação de recursos em ambiente AWS.
 
 ## 📂 Organização do repositório
@@ -60,7 +76,7 @@ Cada laboratório apresenta as etapas executadas, os serviços utilizados e os r
 
 ## 📚 Sobre este repositório
 
-Este repositório representa parte da minha jornada de aprendizado em Cloud Computing, reunindo atividades práticas e documentações que contribuem para o desenvolvimento dos meus conhecimentos em infraestrutura, redes, segurança e serviços de computação em nuvem.
+Este repositório representa parte da minha jornada de aprendizado em Cloud Computing, reunindo atividades práticas e documentações que contribuem para o desenvolvimento dos meus conhecimentos em infraestrutura, redes, segurança, banco de dados e serviços de computação em nuvem.
 
 Os laboratórios possuem finalidade educacional e documentam as configurações realizadas durante a formação.
 
